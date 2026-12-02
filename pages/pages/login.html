@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Login or create a Nile Brew account.">
+  <title>Login / Sign up | Nile Brew</title>
+  <link rel="icon" href="../images/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="logo"><img src="../images/logo.svg" alt="Nile Brew logo" width="40" height="40"> Nile Brew</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav id="menu" class="nav">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="active">Login / Sign up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Login / Sign up</h1>
+      <div class="two-col">
+        <form class="form" id="login-form">
+          <h2>Login</h2>
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" required>
+          <label for="login-pass">Password</label>
+          <input type="password" id="login-pass" required>
+          <button class="btn" type="submit">Login</button>
+          <p class="note"></p>
+        </form>
+        <form class="form" id="signup-form">
+          <h2>Sign up</h2>
+          <label for="su-name">Full name</label>
+          <input type="text" id="su-name" required>
+          <label for="su-email">Email</label>
+          <input type="email" id="su-email" required>
+          <label for="su-pass">Password</label>
+          <input type="password" id="su-pass" minlength="6" required>
+          <label for="su-pass2">Confirm password</label>
+          <input type="password" id="su-pass2" minlength="6" required>
+          <button class="btn" type="submit">Create account</button>
+          <p class="note"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Nile Brew. Fresh coffee and tea, delivered across Egypt.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
